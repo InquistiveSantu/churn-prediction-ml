@@ -56,3 +56,4 @@ Overfitting happens when a model memorizes the training data too closely (includ
 
 **Q8: If you had more time, how would you improve this project?**
 > "I would handle class imbalance (e.g., `class_weight='balanced'`), scale numeric features for Logistic Regression, and try gradient boosting models like XGBoost or LightGBM with cross-validation."
+
